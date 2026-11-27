@@ -281,3 +281,14 @@ bookkeeping. Anything only in chat is lost to a crash, a context compaction, or 
 session — and was usually the most important thing found.
 
 Full rule: `ticket-planning/references/plan-structure.md`, Record as you go.
+
+## 15. No working credentials in tracked files — hard rule
+
+Never write a working password, token, key, or credentialed URL into a file git tracks:
+example env files, docs, tests, fixtures, or comments. Write a placeholder
+(`POSTGRES_PASSWORD=`, `<password>`) and keep the real value in an ignored file or the
+host's secret store. A dev-only value is still a working value.
+
+**Why:** a value in a tracked file ships with every clone, image, and push, and a dev
+default gets copied into production. Secret scanners miss readable passwords, so the rule
+has to hold before any check runs.

@@ -292,3 +292,11 @@ host's secret store. A dev-only value is still a working value.
 **Why:** a value in a tracked file ships with every clone, image, and push, and a dev
 default gets copied into production. Secret scanners miss readable passwords, so the rule
 has to hold before any check runs.
+
+## 16. Re-read a skill every time it runs
+
+When a skill is invoked, Read its `SKILL.md` and every file it lists under "Read before
+starting", in this turn, before any other tool call. Never act from an earlier load.
+
+**Why:** skills change between sessions, and a remembered version runs steps that no
+longer exist or skips ones that were added.

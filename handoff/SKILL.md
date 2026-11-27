@@ -45,7 +45,8 @@ Quietly, without narrating:
 
 ## 3. Sweep for what is missing
 
-**This chat.** Each of these that the file does not already hold:
+**This chat.** Include any compaction summary and the transcript it names. Each of these
+that the file does not already hold:
 
 - A finding that would change what the engineer does.
 - An answer or decision the engineer gave.
@@ -53,8 +54,10 @@ Quietly, without narrating:
 - Work deferred, and checks only a person can run.
 - A claim not yet checked — tagged `[unverified]`.
 - The step in progress and where it stopped.
+- A request the engineer made, or an offer you made, that never got an answer.
 
-**Auto-memory.** The project's memory folder under `~/.claude/projects/`:
+**Auto-memory.** The project's memory folder under `~/.claude/projects/`. Read each file
+in full, not only `MEMORY.md`:
 
 - A fact about this ticket → move it into the planning file.
 - A process rule → offer a change to `working-agreement.md` or a skill in one line
@@ -64,6 +67,7 @@ Quietly, without narrating:
 
 - Each item goes where `plan-structure.md` "Record as you go" puts it. Edit in place;
   never append a session log.
+- An item that belongs to another ticket or the roadmap goes to that file.
 - Results, not reasons. The code explains itself. A why goes in only when it is needed,
   and then as one line.
 - **Delete dead ideas** — dropped options, withdrawn concerns, failed approaches. No note,
@@ -90,9 +94,10 @@ Five lines at most, per `plan-structure.md`:
 
 ## 7. Report
 
-Five lines or fewer:
+Six lines or fewer:
 
 ```
+Swept: 34 chat items, 8 memory files — 3 added
 File: <path> — Concern #7 added, Status rewritten, 2 dead options deleted
 Memory: 1 process rule found — suggest adding to working-agreement §1
 Uncommitted: 3 files
@@ -100,4 +105,5 @@ Still running: dev server on :3000
 Resume with: Read <path> ## Status, then continue.
 ```
 
-Leave out any line with nothing to say.
+`Swept:` is always the first line; no counts means the sweep did not run. Leave out any
+other line with nothing to say.

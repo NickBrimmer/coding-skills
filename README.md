@@ -29,6 +29,7 @@ person live in private files the skills find by path — see [Privacy](#privacy)
 | `retro` | `/retro` | A retrospective on a coding session: suggests changes to the agent's environment — navigation, automated checks, standards, tooling — in order of severity. |
 | `writing-for-agents` | loaded by other skills | Style guide for text an agent reads — skills, `CLAUDE.md`, working-agreement sections, hook messages, planning files, retro suggestions. |
 | `soft-diff-plan` | `/soft-diff-plan` | Soft-diffs the branch against its base (trial merge with `git merge-tree`, overlap and silent-collision checks), writes a resolution plan, and waits. Never merges or rebases without approval. |
+| `ss` | `/ss [N]` | Reads the newest Desktop screenshot, or the newest N, in place. Never moves or renames them; asks before deleting. |
 
 `code-review` hands off to `bug-hunt` when a change generalizes one case to many or
 claims to fix a bug. `adversarial-review` is the heavier version for changes where being
